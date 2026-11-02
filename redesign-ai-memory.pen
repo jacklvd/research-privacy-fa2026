@@ -428,7 +428,7 @@
           "type": "frame",
           "id": "q28dqS",
           "name": "Decisions vs current",
-          "width": 6592,
+          "width": 10576,
           "gap": 16,
           "children": [
             {
@@ -689,6 +689,2151 @@
           "name": "Screens",
           "gap": 48,
           "children": [
+            {
+              "type": "frame",
+              "id": "QgEUQ",
+              "name": "E1 col",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "KAU7h",
+                  "name": "Caption",
+                  "fill": "$text",
+                  "content": "E1 · Start — ChatGPT home (Alex's account)",
+                  "fontFamily": "$font",
+                  "fontSize": 18,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "Btahh",
+                  "name": "E1 · Chat home",
+                  "clip": true,
+                  "width": 1280,
+                  "height": 900,
+                  "fill": "$bg",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nV1Pj",
+                      "name": "Sidebar",
+                      "width": 260,
+                      "height": "fill_container",
+                      "fill": "$bg-nav",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "padding": [
+                        16,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "dMiVn",
+                          "name": "Nav · New chat",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "gap": 10,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "pZfsd",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "square-pen",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "PPWgl",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "New chat",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hAji7",
+                          "name": "Nav · Search chats",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "gap": 10,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "ovCnc",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "search",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "wmrRV",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Search chats",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q34lU",
+                          "name": "Nav · Library",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "gap": 10,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "iCqzh",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "images",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "BbPn0",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Library",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xKPqu",
+                          "name": "Group",
+                          "padding": [
+                            18,
+                            10,
+                            6,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "aWgnv",
+                              "name": "l",
+                              "fill": "$text-3",
+                              "content": "Chats",
+                              "fontFamily": "$font",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "RSX3n",
+                          "name": "Chat · Shift schedule help",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wzuoB",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Shift schedule help",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "aHSfB",
+                          "name": "Chat · Japan trip ideas",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "D4GcO",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Japan trip ideas",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pVKdv",
+                          "name": "Chat · GRE vocab practice",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Yilcw",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "GRE vocab practice",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "PwLrD",
+                          "name": "Chat · Weeknight dinner ideas",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "f8xF5",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Weeknight dinner ideas",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Pp9CZ",
+                          "name": "Chat · Things to do this weekend",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nGk86",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Things to do this weekend",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uho6O",
+                          "name": "Chat · Resume feedback",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NA3ds",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Resume feedback",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GrM75",
+                          "name": "Spacer",
+                          "width": "fill_container",
+                          "height": "fill_container"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "M7VW0",
+                          "name": "Profile button",
+                          "width": "fill_container",
+                          "cornerRadius": 10,
+                          "gap": 10,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "bn45g",
+                              "name": "Avatar",
+                              "width": 30,
+                              "height": 30,
+                              "fill": "#7C5CFC",
+                              "cornerRadius": 15,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "sLdyX",
+                                  "name": "l",
+                                  "fill": "#FFFFFF",
+                                  "content": "A",
+                                  "fontFamily": "$font",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "x8TEP",
+                              "name": "Who",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "e0RIX",
+                                  "name": "Name",
+                                  "fill": "$text",
+                                  "content": "Alex",
+                                  "fontFamily": "$font",
+                                  "fontSize": 14,
+                                  "fontWeight": "500"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "H3mw0",
+                                  "name": "Plan",
+                                  "fill": "$text-3",
+                                  "content": "Free",
+                                  "fontFamily": "$font",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YHLKT",
+                      "name": "Main",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "padding": [
+                        14,
+                        20
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "xFTqX",
+                          "name": "Top bar",
+                          "gap": 6,
+                          "padding": [
+                            6,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "a8RCh",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "ChatGPT",
+                              "fontFamily": "$font",
+                              "fontSize": 18,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "xjY9V",
+                              "name": "i",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "chevron-down",
+                              "library": "lucide",
+                              "fill": "$text-3"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eYLhg",
+                          "name": "Center",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "layout": "vertical",
+                          "gap": 28,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "sAKBj",
+                              "name": "Greeting",
+                              "fill": "$text",
+                              "content": "What can I help with?",
+                              "fontFamily": "$font",
+                              "fontSize": 28,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "X4LIID",
+                              "name": "Composer",
+                              "width": 720,
+                              "fill": "$bg",
+                              "cornerRadius": 28,
+                              "stroke": "$border",
+                              "strokeWidth": 1,
+                              "effect": {
+                                "type": "shadow",
+                                "shadowType": "outer",
+                                "color": "#0000000D",
+                                "offset": {
+                                  "x": 0,
+                                  "y": 4
+                                },
+                                "blur": 16
+                              },
+                              "gap": 12,
+                              "padding": [
+                                16,
+                                18
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "WR1lF",
+                                  "name": "Attach",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "plus",
+                                  "library": "lucide",
+                                  "fill": "$text-2"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "RwaLz",
+                                  "name": "Placeholder",
+                                  "fill": "$text-3",
+                                  "content": "Ask anything",
+                                  "fontFamily": "$font",
+                                  "fontSize": 16,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "drbtB",
+                                  "name": "Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "g95oeT",
+                                  "name": "Send",
+                                  "width": 34,
+                                  "height": 34,
+                                  "fill": "$text",
+                                  "cornerRadius": 17,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "S88P8",
+                                      "name": "i",
+                                      "width": 16,
+                                      "height": 16,
+                                      "icon": "arrow-up",
+                                      "library": "lucide",
+                                      "fill": "#FFFFFF"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GnJ6P",
+              "name": "E2 col",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "vt3cm",
+                  "name": "Caption",
+                  "fill": "$text",
+                  "content": "E2 · Profile menu → Settings",
+                  "fontFamily": "$font",
+                  "fontSize": 18,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "SxUhv",
+                  "name": "E2 · Profile menu",
+                  "clip": true,
+                  "width": 1280,
+                  "height": 900,
+                  "fill": "$bg",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GyUSc",
+                      "name": "Sidebar",
+                      "width": 260,
+                      "height": "fill_container",
+                      "fill": "$bg-nav",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "padding": [
+                        16,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "X9Nfb",
+                          "name": "Nav · New chat",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "gap": 10,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "XRmwg",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "square-pen",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Tkh51",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "New chat",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wMdJt",
+                          "name": "Nav · Search chats",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "gap": 10,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "GLZEK",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "search",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "kW8Sg",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Search chats",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gueMg",
+                          "name": "Nav · Library",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "gap": 10,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "gemms",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "images",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "modzX",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Library",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "b0kVo",
+                          "name": "Group",
+                          "padding": [
+                            18,
+                            10,
+                            6,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "pzO9M",
+                              "name": "l",
+                              "fill": "$text-3",
+                              "content": "Chats",
+                              "fontFamily": "$font",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q7MaP",
+                          "name": "Chat · Shift schedule help",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "b3Yzy",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Shift schedule help",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lFkJL",
+                          "name": "Chat · Japan trip ideas",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Jey4D",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Japan trip ideas",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "I6BuRs",
+                          "name": "Chat · GRE vocab practice",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "EkcqR",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "GRE vocab practice",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jVMum",
+                          "name": "Chat · Weeknight dinner ideas",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ahrwU",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Weeknight dinner ideas",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Z0wOs",
+                          "name": "Chat · Things to do this weekend",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "WwQxo",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Things to do this weekend",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xZeIE",
+                          "name": "Chat · Resume feedback",
+                          "width": "fill_container",
+                          "cornerRadius": 8,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "v9UML7",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Resume feedback",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CHo7K",
+                          "name": "Spacer",
+                          "width": "fill_container",
+                          "height": "fill_container"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "v1aCQ8",
+                          "name": "Profile button",
+                          "width": "fill_container",
+                          "fill": "$pill",
+                          "cornerRadius": 10,
+                          "gap": 10,
+                          "padding": [
+                            8,
+                            10
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "KUBTC",
+                              "name": "Avatar",
+                              "width": 30,
+                              "height": 30,
+                              "fill": "#7C5CFC",
+                              "cornerRadius": 15,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Jl72X",
+                                  "name": "l",
+                                  "fill": "#FFFFFF",
+                                  "content": "A",
+                                  "fontFamily": "$font",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "A0MJJ",
+                              "name": "Who",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "rc59F",
+                                  "name": "Name",
+                                  "fill": "$text",
+                                  "content": "Alex",
+                                  "fontFamily": "$font",
+                                  "fontSize": 14,
+                                  "fontWeight": "500"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "twQWl",
+                                  "name": "Plan",
+                                  "fill": "$text-3",
+                                  "content": "Free",
+                                  "fontFamily": "$font",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FRt0T",
+                      "name": "Main",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "padding": [
+                        14,
+                        20
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ZGFyD",
+                          "name": "Top bar",
+                          "gap": 6,
+                          "padding": [
+                            6,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NllRc",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "ChatGPT",
+                              "fontFamily": "$font",
+                              "fontSize": 18,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "J0sPg",
+                              "name": "i",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "chevron-down",
+                              "library": "lucide",
+                              "fill": "$text-3"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iP11d",
+                          "name": "Center",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "layout": "vertical",
+                          "gap": 28,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FsyUx",
+                              "name": "Greeting",
+                              "fill": "$text",
+                              "content": "What can I help with?",
+                              "fontFamily": "$font",
+                              "fontSize": 28,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Ybbpz",
+                              "name": "Composer",
+                              "width": 720,
+                              "fill": "$bg",
+                              "cornerRadius": 28,
+                              "stroke": "$border",
+                              "strokeWidth": 1,
+                              "effect": {
+                                "type": "shadow",
+                                "shadowType": "outer",
+                                "color": "#0000000D",
+                                "offset": {
+                                  "x": 0,
+                                  "y": 4
+                                },
+                                "blur": 16
+                              },
+                              "gap": 12,
+                              "padding": [
+                                16,
+                                18
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "kRay2",
+                                  "name": "Attach",
+                                  "width": 18,
+                                  "height": 18,
+                                  "icon": "plus",
+                                  "library": "lucide",
+                                  "fill": "$text-2"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "F1Gz9K",
+                                  "name": "Placeholder",
+                                  "fill": "$text-3",
+                                  "content": "Ask anything",
+                                  "fontFamily": "$font",
+                                  "fontSize": 16,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "hI6nr",
+                                  "name": "Spacer",
+                                  "width": "fill_container",
+                                  "height": 1
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "V3YLxz",
+                                  "name": "Send",
+                                  "width": 34,
+                                  "height": 34,
+                                  "fill": "$text",
+                                  "cornerRadius": 17,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "IaFnP",
+                                      "name": "i",
+                                      "width": 16,
+                                      "height": 16,
+                                      "icon": "arrow-up",
+                                      "library": "lucide",
+                                      "fill": "#FFFFFF"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yRdCL",
+                      "layoutPosition": "absolute",
+                      "x": 10,
+                      "y": 528,
+                      "name": "Profile menu",
+                      "width": 300,
+                      "fill": "$bg",
+                      "cornerRadius": 16,
+                      "stroke": "$border",
+                      "strokeWidth": 1,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#0000001F",
+                        "offset": {
+                          "x": 0,
+                          "y": 8
+                        },
+                        "blur": 28
+                      },
+                      "layout": "vertical",
+                      "gap": 2,
+                      "padding": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "m8InOP",
+                          "name": "Item · Upgrade plan",
+                          "width": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 10,
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "o0YGBZ",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "sparkles",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Whjnm",
+                              "name": "l",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Upgrade plan",
+                              "fontFamily": "$font",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "QKurt",
+                          "name": "Item · Personalization",
+                          "width": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 10,
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "GChzs",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "smile",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "P9b9z",
+                              "name": "l",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Personalization",
+                              "fontFamily": "$font",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "J9mwS",
+                          "name": "Item · Profile",
+                          "width": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 10,
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "J7kTL",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "circle-user",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "KI57Z",
+                              "name": "l",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Profile",
+                              "fontFamily": "$font",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "p5RUh",
+                          "name": "Item · Settings",
+                          "width": "fill_container",
+                          "fill": "$pill",
+                          "cornerRadius": 10,
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "ZGZuI",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "settings",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "L25zk",
+                              "name": "l",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Settings",
+                              "fontFamily": "$font",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "LBJfq",
+                          "name": "Divider",
+                          "fill": "$border",
+                          "width": "fill_container",
+                          "height": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ilq1W",
+                          "name": "Item · Help",
+                          "width": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 10,
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "Gei3Q",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "life-buoy",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "TpRcf",
+                              "name": "l",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Help",
+                              "fontFamily": "$font",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "JsvKy",
+                              "name": "c",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "chevron-right",
+                              "library": "lucide",
+                              "fill": "$text-3"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "QcSnw",
+                          "name": "Item · Log out",
+                          "width": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 10,
+                          "gap": 12,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "BDKnA",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "log-out",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "WkHfR",
+                              "name": "l",
+                              "fill": "$text",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Log out",
+                              "fontFamily": "$font",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "N0s4uf",
+              "name": "E3 col",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "afwx7",
+                  "name": "Caption",
+                  "fill": "$text",
+                  "content": "E3 · Settings opens on General (B adds “Memory” to nav)",
+                  "fontFamily": "$font",
+                  "fontSize": 18,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "ZraWs",
+                  "name": "E3 · Settings › General",
+                  "clip": true,
+                  "width": 1280,
+                  "height": 900,
+                  "fill": "$surface",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rNuc4",
+                      "name": "Nav",
+                      "width": 280,
+                      "height": "fill_container",
+                      "fill": "$bg-nav",
+                      "stroke": "$border",
+                      "strokeWidth": {
+                        "right": 1
+                      },
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        24,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Zb14C",
+                          "name": "Back",
+                          "gap": 10,
+                          "padding": [
+                            8,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "yk0RW",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "arrow-left",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "oBVim",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Back to app",
+                              "fontFamily": "$font",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LwkJ3",
+                          "name": "Search",
+                          "width": "fill_container",
+                          "fill": "$pill",
+                          "cornerRadius": 20,
+                          "gap": 8,
+                          "padding": [
+                            10,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "w7RW3B",
+                              "name": "i",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "search",
+                              "library": "lucide",
+                              "fill": "$text-2"
+                            },
+                            {
+                              "type": "text",
+                              "id": "A37tN",
+                              "name": "l",
+                              "fill": "$text-3",
+                              "content": "Search",
+                              "fontFamily": "$font",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "AF16M",
+                          "name": "Group",
+                          "padding": [
+                            16,
+                            12,
+                            6,
+                            12
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "S1jJ2",
+                              "name": "l",
+                              "fill": "$text-3",
+                              "content": "Personal",
+                              "fontFamily": "$font",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XoAXv",
+                          "name": "Nav · General",
+                          "width": "fill_container",
+                          "fill": "$pill",
+                          "cornerRadius": 10,
+                          "gap": 10,
+                          "padding": [
+                            9,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "TJilm",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "settings",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "oWLMg",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "General",
+                              "fontFamily": "$font",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gsDxc",
+                          "name": "Nav · Appearance",
+                          "width": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 10,
+                          "gap": 10,
+                          "padding": [
+                            9,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "a0bZO5",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "sun",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "z4yhYO",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Appearance",
+                              "fontFamily": "$font",
+                              "fontSize": 15
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "faxaw",
+                          "name": "Nav · Notifications",
+                          "width": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 10,
+                          "gap": 10,
+                          "padding": [
+                            9,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "gHzCA",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "bell",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "rPfra",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Notifications",
+                              "fontFamily": "$font",
+                              "fontSize": 15
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eT71r",
+                          "name": "Nav · Account",
+                          "width": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 10,
+                          "gap": 10,
+                          "padding": [
+                            9,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "K0ejx",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "circle-user",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "wptDo",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Account",
+                              "fontFamily": "$font",
+                              "fontSize": 15
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "W1eEv",
+                          "name": "Nav · Personalization",
+                          "width": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 10,
+                          "gap": 10,
+                          "padding": [
+                            9,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "EWXR9",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "smile",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "EoxLk",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Personalization",
+                              "fontFamily": "$font",
+                              "fontSize": 15
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q9XqZG",
+                          "name": "Nav · Memory",
+                          "width": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 10,
+                          "gap": 10,
+                          "padding": [
+                            9,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "bCXWQ",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "brain",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DrUBI",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Memory",
+                              "fontFamily": "$font",
+                              "fontSize": 15
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "G0A7pA",
+                          "name": "Nav · Data controls",
+                          "width": "fill_container",
+                          "fill": "#00000000",
+                          "cornerRadius": 10,
+                          "gap": 10,
+                          "padding": [
+                            9,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "Sgm44",
+                              "name": "i",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "shield",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "text",
+                              "id": "JMk1d",
+                              "name": "l",
+                              "fill": "$text",
+                              "content": "Data controls",
+                              "fontFamily": "$font",
+                              "fontSize": 15
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OTd69",
+                      "name": "Main",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 22,
+                      "padding": [
+                        40,
+                        60
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "R1b4o",
+                          "name": "Title",
+                          "fill": "$text",
+                          "content": "General",
+                          "fontFamily": "$font",
+                          "fontSize": 28,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "I7ia5c",
+                          "name": "Settings card",
+                          "width": "fill_container",
+                          "fill": "$bg",
+                          "cornerRadius": 16,
+                          "stroke": "$border",
+                          "strokeWidth": 1,
+                          "layout": "vertical",
+                          "padding": [
+                            4,
+                            24
+                          ],
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "IB0EG",
+                              "name": "Row · Appearance",
+                              "width": "fill_container",
+                              "stroke": "$border",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "padding": [
+                                18,
+                                0
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "VEeV5",
+                                  "name": "Label",
+                                  "fill": "$text",
+                                  "content": "Appearance",
+                                  "fontFamily": "$font",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "X02WI8",
+                                  "name": "Value",
+                                  "fill": "$pill",
+                                  "cornerRadius": 18,
+                                  "gap": 6,
+                                  "padding": [
+                                    7,
+                                    14
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "UnIRW",
+                                      "name": "l",
+                                      "fill": "$text",
+                                      "content": "System",
+                                      "fontFamily": "$font",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "icon",
+                                      "id": "mDHoT",
+                                      "name": "i",
+                                      "width": 14,
+                                      "height": 14,
+                                      "icon": "chevron-down",
+                                      "library": "lucide",
+                                      "fill": "$text-2"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "R1TLMf",
+                              "name": "Row · Accent color",
+                              "width": "fill_container",
+                              "stroke": "$border",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "padding": [
+                                18,
+                                0
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "r9NtYe",
+                                  "name": "Label",
+                                  "fill": "$text",
+                                  "content": "Accent color",
+                                  "fontFamily": "$font",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "wOYmp",
+                                  "name": "Value",
+                                  "fill": "$pill",
+                                  "cornerRadius": 18,
+                                  "gap": 6,
+                                  "padding": [
+                                    7,
+                                    14
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Ypsul",
+                                      "name": "l",
+                                      "fill": "$text",
+                                      "content": "Default",
+                                      "fontFamily": "$font",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "icon",
+                                      "id": "Ktsf1",
+                                      "name": "i",
+                                      "width": 14,
+                                      "height": 14,
+                                      "icon": "chevron-down",
+                                      "library": "lucide",
+                                      "fill": "$text-2"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "nWS86",
+                              "name": "Row · Language",
+                              "width": "fill_container",
+                              "stroke": "$border",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "padding": [
+                                18,
+                                0
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "X0oSJ",
+                                  "name": "Label",
+                                  "fill": "$text",
+                                  "content": "Language",
+                                  "fontFamily": "$font",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "jOCgs",
+                                  "name": "Value",
+                                  "fill": "$pill",
+                                  "cornerRadius": 18,
+                                  "gap": 6,
+                                  "padding": [
+                                    7,
+                                    14
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "e7DoG",
+                                      "name": "l",
+                                      "fill": "$text",
+                                      "content": "Auto-detect",
+                                      "fontFamily": "$font",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "icon",
+                                      "id": "W9PbO",
+                                      "name": "i",
+                                      "width": 14,
+                                      "height": 14,
+                                      "icon": "chevron-down",
+                                      "library": "lucide",
+                                      "fill": "$text-2"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "M0e4Q4",
+                              "name": "Row · Spoken language",
+                              "width": "fill_container",
+                              "stroke": "$border",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "padding": [
+                                18,
+                                0
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "z5FmG",
+                                  "name": "Label",
+                                  "fill": "$text",
+                                  "content": "Spoken language",
+                                  "fontFamily": "$font",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "ml4HE",
+                                  "name": "Value",
+                                  "fill": "$pill",
+                                  "cornerRadius": 18,
+                                  "gap": 6,
+                                  "padding": [
+                                    7,
+                                    14
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "YvcKx",
+                                      "name": "l",
+                                      "fill": "$text",
+                                      "content": "Auto-detect",
+                                      "fontFamily": "$font",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "icon",
+                                      "id": "I73aH7",
+                                      "name": "i",
+                                      "width": 14,
+                                      "height": 14,
+                                      "icon": "chevron-down",
+                                      "library": "lucide",
+                                      "fill": "$text-2"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "TOykk",
+                              "name": "Row · Voice",
+                              "width": "fill_container",
+                              "stroke": "$border",
+                              "strokeWidth": {
+                                "bottom": 1
+                              },
+                              "padding": [
+                                18,
+                                0
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "rp9B6",
+                                  "name": "Label",
+                                  "fill": "$text",
+                                  "content": "Voice",
+                                  "fontFamily": "$font",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Nfu06",
+                                  "name": "Value",
+                                  "fill": "$pill",
+                                  "cornerRadius": 18,
+                                  "gap": 6,
+                                  "padding": [
+                                    7,
+                                    14
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "ok4kt",
+                                      "name": "l",
+                                      "fill": "$text",
+                                      "content": "Breeze",
+                                      "fontFamily": "$font",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "icon",
+                                      "id": "PTcdX",
+                                      "name": "i",
+                                      "width": 14,
+                                      "height": 14,
+                                      "icon": "chevron-down",
+                                      "library": "lucide",
+                                      "fill": "$text-2"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Dkumq",
+                              "name": "Row · Show follow-up suggestions in chats",
+                              "width": "fill_container",
+                              "padding": [
+                                18,
+                                0
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "J76XW",
+                                  "name": "Label",
+                                  "fill": "$text",
+                                  "content": "Show follow-up suggestions in chats",
+                                  "fontFamily": "$font",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "i6aWWZ",
+                                  "name": "Value",
+                                  "fill": "$pill",
+                                  "cornerRadius": 18,
+                                  "gap": 6,
+                                  "padding": [
+                                    7,
+                                    14
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "DMZ8o",
+                                      "name": "l",
+                                      "fill": "$text",
+                                      "content": "On",
+                                      "fontFamily": "$font",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "icon",
+                                      "id": "eXaw6",
+                                      "name": "i",
+                                      "width": 14,
+                                      "height": 14,
+                                      "icon": "chevron-down",
+                                      "library": "lucide",
+                                      "fill": "$text-2"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
             {
               "type": "frame",
               "id": "fMgja",
