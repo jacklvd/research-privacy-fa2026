@@ -11,9 +11,18 @@ Shared materials (persona, seeded memories, tasks, survey questions) are in [REA
 - **Roles:** one researcher facilitates and swaps screens; the other takes notes in [`notes-template.csv`](./notes-template.csv) (one row per participant, `round` = 1).
 - **Materials:** consent form, scenario card, B v1 screens from the pen.dev board, timer.
 
-### How the prototype runs (screen swapping, no clickable prototype yet)
+### Clickable prototype
 
-B v1 is a set of static screens, not a clickable prototype. The facilitator shows the screens full-screen and swaps to the next one when the participant clicks or taps the matching element, like a paper prototype. If they click something that has no screen, say "That part isn't built yet. What would you expect to see?", note it as a wrong path, and stay on the current screen.
+Open [`prototype-b-v1.html`](./prototype-b-v1.html) in Chrome or Edge, full-screen (F11). It runs offline and follows the flow in the table below. Clicking anything that isn't built shows "That part isn't built yet. What would you expect to see?".
+
+Facilitator keys:
+
+- **Shift+R** resets to E1 and restores any forgotten memories. Press it before each task.
+- **Shift+L** shows the log of clicks on unbuilt parts (wrong paths). Close the log before the participant continues.
+
+### Fallback: screen swapping
+
+If the HTML prototype can't be used, B v1 also works as a set of static screens. The facilitator shows the screens full-screen and swaps to the next one when the participant clicks or taps the matching element, like a paper prototype. If they click something that has no screen, say "That part isn't built yet. What would you expect to see?", note it as a wrong path, and stay on the current screen.
 
 Every task starts from **E1 · Chat home**, so participants must find their own way to memory.
 

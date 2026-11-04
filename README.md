@@ -34,6 +34,7 @@ The full proposal is in [`Privacy Security Research.pdf`](./Privacy%20Security%2
 |---|---|
 | [`TODO.md`](./TODO.md) | Open tasks before Round 1, with owners |
 | [`redesign-ai-memory.pen`](./redesign-ai-memory.pen) | pen.dev design board (keep `redesign-ai-memory-assets/` next to it) |
+| [`prototype-b-v1.html`](./prototype-b-v1.html) | Clickable Prototype B v1 for Round 1 (open in a browser; Shift+R resets) |
 | [`ROUND1.md`](./ROUND1.md) | Round 1 protocol (B v1 only): screen-swap flow, shortened session, formative debrief |
 | [`notes-template.csv`](./notes-template.csv) | Note-taking sheet: one row per participant; leave A columns blank in Round 1 |
 

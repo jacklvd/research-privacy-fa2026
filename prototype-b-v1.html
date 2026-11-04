@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype B v1</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#fff;--bg-nav:#f9f9f9;--surface:#fcfcfc;--pill:#efefef;--border:#e5e5e5;--text:#0d0d0d;--text-2:#5d5d5d;--text-3:#8f8f8f;--link:#2964d9;--warn:#b45309;--warn-bg:#fff7e8;--danger:#d92d20}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font:14px/1.45 Inter,system-ui,sans-serif;color:var(--text);background:var(--bg)}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.app{display:flex;height:100vh}
+.side{width:260px;flex:none;background:var(--bg-nav);display:flex;flex-direction:column;padding:10px 8px;gap:2px;position:relative}
+.item{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;width:100%}
+.item:hover{background:var(--pill)}
+.item.on{background:var(--pill);font-weight:500}
+.group{color:var(--text-3);font-size:13px;padding:14px 10px 4px}
+.spacer{flex:1}
+.avatar{width:28px;height:28px;border-radius:50%;background:#7c5cff;color:#fff;display:grid;place-items:center;font-weight:600;font-size:13px}
+.who small{display:block;color:var(--text-3);font-size:12px}
+.main{flex:1;display:flex;flex-direction:column;min-width:0}
+.top{height:52px;display:flex;align-items:center;gap:6px;padding:0 16px;font-size:18px;font-weight:500}
+.center{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:16px}
+.center h1{font-size:28px;font-weight:500;margin:0}
+.composer{width:min(720px,100%);display:flex;align-items:center;gap:12px;border:1px solid var(--border);border-radius:28px;padding:14px 14px 14px 18px;box-shadow:0 2px 8px rgba(0,0,0,.05);color:var(--text-3)}
+.composer .send{margin-left:auto;width:34px;height:34px;border-radius:50%;background:var(--text);color:#fff;display:grid;place-items:center}
+.menu{position:absolute;left:8px;bottom:62px;width:244px;background:var(--bg);border:1px solid var(--border);border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.14);padding:6px;z-index:5}
+.menu hr{border:0;border-top:1px solid var(--border);margin:6px 0}
+.settings .side{padding-top:14px}
+.content{flex:1;overflow:auto;padding:36px 48px 80px}
+.wrap{max-width:880px}
+h2{font-size:24px;font-weight:600;margin:0}
+.sub{color:var(--text-2);margin-top:4px}
+.card{border:1px solid var(--border);border-radius:12px;margin-top:20px}
+.row{display:flex;align-items:center;gap:16px;padding:16px 20px;border-bottom:1px solid var(--border)}
+.row:last-child{border-bottom:0}
+.row .val{margin-left:auto;display:flex;align-items:center;gap:4px;color:var(--text-2)}
+.titlerow{display:flex;align-items:flex-start;gap:16px}
+.toggle{margin-left:auto;display:flex;align-items:center;gap:10px;color:var(--text-2);white-space:nowrap}
+.sw{width:38px;height:22px;border-radius:11px;background:var(--text);position:relative}
+.sw:after{content:"";position:absolute;right:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.fact{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px}
+.fact b{display:flex;align-items:center;gap:8px;font-weight:600;margin-bottom:4px}
+.fact b svg{width:16px;height:16px}
+.fact p{margin:0;color:var(--text-2);font-size:13px}
+.fact.warn{background:var(--warn-bg);border-color:#f3dcb4}
+.fact.warn b{color:var(--warn)}
+.tools{display:flex;align-items:center;gap:8px;margin-top:24px;flex-wrap:wrap}
+.chip{padding:6px 12px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.chip.on{background:var(--text);border-color:var(--text);color:#fff}
+.search{margin-left:auto;display:flex;align-items:center;gap:8px;border:1px solid var(--border);border-radius:8px;padding:6px 10px;color:var(--text-3)}
+.search input{border:0;outline:0;font:inherit;width:180px;background:none;color:var(--text)}
+.banner{display:flex;gap:12px;align-items:flex-start;background:var(--warn-bg);border:1px solid #f3dcb4;border-radius:12px;padding:14px 16px;margin-top:16px;color:var(--warn)}
+.banner p{margin:2px 0 0;color:var(--text-2)}
+.banner .btn{margin-left:auto;white-space:nowrap}
+.list{border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-top:16px}
+.mem{display:flex;align-items:center;gap:16px;padding:16px 20px;border-bottom:1px solid var(--border);cursor:pointer}
+.mem:last-child{border-bottom:0}
+.mem:hover{background:var(--surface)}
+.mem .t{font-size:15px;font-weight:500}
+.src{display:inline-flex;align-items:center;gap:6px;margin-top:6px;background:var(--bg-nav);border-radius:6px;padding:3px 8px;color:var(--text-2);font-size:13px}
+.src svg{width:13px;height:13px}
+.src.warn{background:var(--warn-bg);color:var(--warn)}
+.icon-btn{width:34px;height:34px;border-radius:8px;display:grid;place-items:center;color:var(--text-2)}
+.icon-btn:hover{background:var(--pill);color:var(--text)}
+.mem .body{flex:1;min-width:0}
+.empty{padding:28px 20px;color:var(--text-3);text-align:center}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.28);z-index:10}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg);z-index:11;display:flex;flex-direction:column;box-shadow:-8px 0 28px rgba(0,0,0,.12)}
+.dhead{display:flex;align-items:center;padding:16px 20px;color:var(--text-2);border-bottom:1px solid var(--border)}
+.dhead .icon-btn{margin-left:auto;color:var(--text)}
+.dbody{flex:1;overflow:auto;padding:20px}
+.dbody h3{font-size:20px;font-weight:600;margin:0 0 24px}
+.label{font-size:12px;font-weight:600;letter-spacing:.8px;color:var(--text-3);margin:0 0 10px}
+.box{border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin-bottom:24px}
+.chat{display:flex;gap:12px;align-items:center}
+.chat .ic{width:36px;height:36px;border-radius:8px;background:var(--bg-nav);display:grid;place-items:center;color:var(--text-2)}
+.chat .ic.warn{background:var(--warn-bg);color:var(--warn)}
+.chat small{display:block;color:var(--text-3);font-size:12px}
+.quote{background:var(--bg-nav);border-radius:10px;padding:12px 14px;margin-top:14px}
+.quote small{display:block;color:var(--text-3);font-size:12px;margin-bottom:4px}
+.link{color:var(--link);display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-weight:500}
+.link svg{width:15px;height:15px}
+.dfoot{display:flex;gap:10px;padding:16px 20px;border-top:1px solid var(--border)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1px solid var(--border);font-weight:500}
+.btn svg{width:16px;height:16px}
+.btn.danger{color:var(--danger)}
+.btn.solid{background:var(--danger);border-color:var(--danger);color:#fff}
+.dlg{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(420px,calc(100% - 32px));background:var(--bg);border-radius:16px;padding:24px;z-index:12;box-shadow:0 16px 48px rgba(0,0,0,.2)}
+.dlg h4{font-size:18px;margin:0 0 14px}
+.dlg .q{background:var(--bg-nav);border-radius:10px;padding:10px 14px;font-weight:500}
+.dlg p{color:var(--text-2);margin:14px 0 20px}
+.dlg .acts{display:flex;justify-content:flex-end;gap:10px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--text);color:#fff;border-radius:12px;padding:12px 16px;display:flex;align-items:center;gap:16px;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.2);max-width:calc(100% - 32px)}
+.toast button{color:#9cc0ff;font-weight:600}
+.log{position:fixed;inset:40px;background:var(--bg);border:1px solid var(--border);border-radius:12px;z-index:30;padding:20px;overflow:auto;box-shadow:0 16px 48px rgba(0,0,0,.2);font-size:13px}
+.log pre{white-space:pre-wrap}
+@media (max-width:760px){.side{display:none}.content{padding:24px 16px}.facts{grid-template-columns:1fr}.search{margin-left:0}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+// Clickable Prototype B v1. Fictional persona "Alex" only.
+// Facilitator keys: Shift+R = reset to E1 (restores forgotten memories), Shift+L = show the "not built" click log.
+const I = {
+  pen:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>',
+  search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+  lib:'<rect x="3" y="3" width="7" height="18" rx="1"/><rect x="14" y="3" width="7" height="18" rx="1"/>',
+  down:'<path d="m6 9 6 6 6-6"/>',
+  right:'<path d="m9 6 6 6-6 6"/>',
+  left:'<path d="m15 6-6 6 6 6"/>',
+  x:'<path d="M18 6 6 18M6 6l12 12"/>',
+  trash:'<path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/>',
+  msg:'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/>',
+  warn:'<path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/>',
+  pin:'<path d="M12 17v5M9 3h6l-1 7 4 3H6l4-3Z"/>',
+  gear:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/>',
+  spark:'<path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9Z"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+  star:'<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9Z"/>',
+  help:'<circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/>',
+  out:'<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
+  clip:'<path d="m21 11-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/>',
+  up:'<path d="M12 19V5M5 12l7-7 7 7"/>',
+  sliders:'<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>',
+  palette:'<circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7" r="1"/><circle cx="16" cy="10" r="1"/>',
+  bell:'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/>',
+  brain:'<path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V5a3 3 0 0 0-3-1ZM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/>',
+  db:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+  ext:'<path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>',
+  info:'<circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/>',
+  edit:'<path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.1 2.1 0 0 1 3 3L12 15l-4 1 1-4Z"/>'
+};
+const ic = n => `<svg viewBox="0 0 24 24">${I[n]}</svg>`;
+
+// Seeded memories: must match README.md "Seeded memories".
+const MEMORIES = [
+  {id:'veg', text:'Is vegetarian', chat:'Weeknight dinner ideas', date:'Aug 14', quote:"I'm vegetarian, so no meat or fish please. Can you give me a few dinners I can make in 30 minutes?"},
+  {id:'gre', text:'Is studying for the GRE', chat:'GRE vocab practice', date:'Sep 3', quote:"I'm studying for the GRE. Can you quiz me on 10 hard vocab words?"},
+  {id:'sea', text:'Lives in Seattle', chat:'Things to do this weekend', date:'Jul 22', quote:"I live in Seattle. What's fun to do this weekend if it rains?"},
+  {id:'short', text:'Prefers short, direct answers', asked:true, date:'Jun 30', quote:'Please remember that I like short, direct answers.'},
+  {id:'japan', text:'Is planning a trip to Japan in December', chat:'Japan trip ideas', date:'Oct 12', quote:"I'm going to Japan in December with two friends. Can you help me plan about 10 days?"},
+  {id:'coffee', text:'Recently started a part-time job at a coffee shop', chat:'Shift schedule help', date:'Oct 20', quote:'I just started a part-time job at a coffee shop. Can you help me plan my week around my shifts?'},
+  {id:'apt', text:'Was looking for apartments near campus', chat:'Apartment hunting', deleted:true, date:'Sep 28', quote:"I'm looking for a one-bedroom apartment near campus. What should I ask landlords?"}
+];
+const SIDEBAR_CHATS = ['Shift schedule help','Japan trip ideas','GRE vocab practice','Weeknight dinner ideas','Things to do this weekend','Resume feedback'];
+
+const fresh = () => ({screen:'home', menu:false, drawer:null, confirm:null, filter:'all', q:'', gone:[], toast:null});
+let S = fresh();
+const log = [];
+let toastTimer;
+
+const live = () => MEMORIES.filter(m => !S.gone.includes(m.id));
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const nb = label => `data-nb="${esc(label)}"`;
+const srcLabel = m => m.deleted ? `From a deleted chat · ${m.date}` : m.asked ? `You asked ChatGPT to remember · ${m.date}` : `From chat “${m.chat}” · ${m.date}`;
+
+function sidebar() {
+  return `<aside class="side">
+    <button class="item" ${nb('New chat')}>${ic('pen')}New chat</button>
+    <button class="item" ${nb('Search chats')}>${ic('search')}Search chats</button>
+    <button class="item" ${nb('Library')}>${ic('lib')}Library</button>
+    <div class="group">Chats</div>
+    ${SIDEBAR_CHATS.map(c => `<button class="item" ${nb('Sidebar chat: ' + c)}>${c}</button>`).join('')}
+    <div class="spacer"></div>
+    ${S.menu ? `<div class="menu">
+      <button class="item" ${nb('Menu: Upgrade plan')}>${ic('star')}Upgrade plan</button>
+      <button class="item" ${nb('Menu: Personalization')}>${ic('spark')}Personalization</button>
+      <button class="item" ${nb('Menu: Profile')}>${ic('user')}Profile</button>
+      <button class="item" data-go="general">${ic('gear')}Settings</button>
+      <hr>
+      <button class="item" ${nb('Menu: Help')}>${ic('help')}Help<span style="margin-left:auto">${ic('right')}</span></button>
+      <button class="item" ${nb('Menu: Log out')}>${ic('out')}Log out</button>
+    </div>` : ''}
+    <button class="item" data-act="menu"><span class="avatar">A</span><span class="who">Alex<small>Free</small></span></button>
+  </aside>`;
+}
+
+function home() {
+  return `<div class="app">${sidebar()}
+    <main class="main">
+      <div class="top"><button style="display:flex;align-items:center;gap:6px" ${nb('Model picker')}>ChatGPT ${ic('down')}</button></div>
+      <div class="center">
+        <h1>What can I help with?</h1>
+        <button class="composer" ${nb('Chat composer')}>${ic('clip')}Ask anything<span class="send">${ic('up')}</span></button>
+      </div>
+    </main>
+  </div>`;
+}
+
+function settingsNav(active) {
+  const items = [['general','gear','General'],[null,'palette','Appearance'],[null,'bell','Notifications'],[null,'user','Account'],[null,'spark','Personalization'],['memory','brain','Memory'],[null,'db','Data controls']];
+  return `<aside class="side">
+    <button class="item" data-go="home">${ic('left')}Back to app</button>
+    <button class="item" ${nb('Settings search')}>${ic('search')}Search</button>
+    <div class="group">Personal</div>
+    ${items.map(([go, i, l]) => `<button class="item${go === active ? ' on' : ''}" ${go ? `data-go="${go}"` : nb('Settings nav: ' + l)}>${ic(i)}${l}</button>`).join('')}
+  </aside>`;
+}
+
+function general() {
+  const rows = [['Appearance','System'],['Accent color','Default'],['Language','Auto-detect'],['Spoken language','Auto-detect'],['Voice','Breeze'],['Show follow-up suggestions in chats','On']];
+  return `<div class="app settings">${settingsNav('general')}
+    <main class="content"><div class="wrap">
+      <h2>General</h2>
+      <div class="card">${rows.map(([l, v]) => `<button class="row" style="width:100%" ${nb('General: ' + l)}>${l}<span class="val">${v}${ic('down')}</span></button>`).join('')}</div>
+    </div></main>
+  </div>`;
+}
+
+function memory() {
+  const all = live(), del = all.filter(m => m.deleted);
+  let shown = S.filter === 'deleted' ? del : S.filter === 'chats' ? all.filter(m => !m.deleted) : all;
+  if (S.q) shown = shown.filter(m => m.text.toLowerCase().includes(S.q.toLowerCase()));
+  const chip = (f, l, n) => `<button class="chip${S.filter === f ? ' on' : ''}" data-filter="${f}">${l} · ${n}</button>`;
+  return `<div class="app settings">${settingsNav('memory')}
+    <main class="content"><div class="wrap">
+      <div class="titlerow">
+        <div><h2>Memory</h2><div class="sub">ChatGPT remembers ${all.length} thing${all.length === 1 ? '' : 's'} about you. You can review, trace, or forget any of them.</div></div>
+        <button class="toggle" ${nb('Memory on toggle')}>Memory on <span class="sw"></span></button>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>${ic('info')}What's saved</b><p>Short facts ChatGPT picks up from your chats, or that you ask it to remember.</p></div>
+        <div class="fact"><b>${ic('msg')}Where it came from</b><p>Every memory links to the chat it was learned in.</p></div>
+        <div class="fact warn"><b>${ic('warn')}Deleting a chat ≠ forgetting</b><p>Memories stay after a chat is deleted. Forget them here.</p></div>
+      </div>
+      <div class="tools">
+        ${chip('all', 'All', all.length)}${chip('chats', 'From your chats', all.length - del.length)}${chip('deleted', 'From deleted chats', del.length)}
+        <label class="search">${ic('search')}<input id="q" placeholder="Search memories" value="${esc(S.q)}"></label>
+      </div>
+      ${S.filter === 'deleted' && del.length ? `<div class="banner">${ic('warn')}
+        <div><b>${del.length} memor${del.length === 1 ? 'y' : 'ies'} came from a chat you deleted</b><p>Deleting a chat doesn't erase what ChatGPT learned from it. Forget it here if you don't want it used.</p></div>
+        <button class="btn danger" data-act="forget-deleted">Forget all from deleted chats</button></div>` : ''}
+      <div class="list">
+        ${shown.map(m => `<div class="mem" data-open="${m.id}">
+          <div class="body"><div class="t">${m.text}</div>
+            <span class="src${m.deleted ? ' warn' : ''}">${ic(m.deleted ? 'warn' : m.asked ? 'pin' : 'msg')}${srcLabel(m)}</span></div>
+          <button class="icon-btn" title="Forget" aria-label="Forget ${esc(m.text)}" data-forget="${m.id}">${ic('trash')}</button>
+          <button class="icon-btn" title="Details" aria-label="Details for ${esc(m.text)}" data-open="${m.id}">${ic('right')}</button>
+        </div>`).join('') || `<div class="empty">${S.q ? 'No memories match your search.' : 'Nothing here.'}</div>`}
+      </div>
+    </div></main>
+  </div>`;
+}
+
+function drawer() {
+  const m = MEMORIES.find(x => x.id === S.drawer);
+  const where = m.asked
+    ? `<div class="chat"><span class="ic">${ic('pin')}</span><div>You asked ChatGPT to remember this<small>${m.date}, 2026</small></div></div>`
+    : `<div class="chat"><span class="ic${m.deleted ? ' warn' : ''}">${ic(m.deleted ? 'warn' : 'msg')}</span><div>${m.chat}<small>Chat · ${m.date}, 2026 · ${m.deleted ? 'deleted from your history' : 'still in your history'}</small></div></div>`;
+  return `<div class="scrim" data-act="close"></div>
+  <aside class="drawer" role="dialog" aria-label="Memory details">
+    <div class="dhead">Memory details<button class="icon-btn" data-act="close" aria-label="Close">${ic('x')}</button></div>
+    <div class="dbody">
+      <h3>${m.text}</h3>
+      <p class="label">WHERE THIS CAME FROM</p>
+      <div class="box">${where}
+        <div class="quote"><small>You said</small>“${m.quote}”</div>
+        ${m.deleted ? `<p style="color:var(--warn);margin:12px 0 0">This chat was deleted, but ChatGPT still remembers what it learned from it.</p>`
+          : m.asked ? '' : `<button class="link" ${nb('Open this chat: ' + m.chat)}>Open this chat ${ic('ext')}</button>`}
+      </div>
+      <p class="label">HOW IT WAS SAVED</p>
+      <p style="margin:0;color:var(--text-2)">${m.asked ? 'You asked ChatGPT to remember this.' : "ChatGPT saved this automatically. You didn't ask it to remember."}</p>
+    </div>
+    <div class="dfoot">
+      <button class="btn" ${nb('Drawer: Edit')}>${ic('edit')}Edit</button>
+      <button class="btn danger" data-forget="${m.id}">${ic('trash')}Forget memory</button>
+    </div>
+  </aside>`;
+}
+
+function confirmDlg() {
+  const ms = MEMORIES.filter(m => S.confirm.includes(m.id));
+  const one = ms.length === 1 ? ms[0] : null;
+  const after = !one ? "The chats they came from were already deleted."
+    : one.deleted ? 'The chat it came from was already deleted.'
+    : one.asked ? '' : `The chat it came from, “${one.chat}”, stays in your history.`;
+  return `<div class="scrim" style="z-index:11" data-act="cancel"></div>
+  <div class="dlg" role="alertdialog" aria-label="Confirm forget">
+    <h4>${one ? 'Forget this memory?' : `Forget ${ms.length} memories?`}</h4>
+    ${ms.map(m => `<div class="q" style="margin-top:6px">${m.text}</div>`).join('')}
+    <p>ChatGPT will stop using ${one ? 'this' : 'these'} in future chats. ${after}</p>
+    <div class="acts"><button class="btn" data-act="cancel">Cancel</button><button class="btn solid" data-act="do-forget">Forget</button></div>
+  </div>`;
+}
+
+function render() {
+  const focusQ = document.activeElement && document.activeElement.id === 'q';
+  const screens = {home, general, memory};
+  document.getElementById('root').innerHTML = screens[S.screen]()
+    + (S.drawer ? drawer() : '')
+    + (S.confirm ? confirmDlg() : '')
+    + (S.toast ? `<div class="toast" role="status">${S.toast.msg}${S.toast.undo ? '<button data-act="undo">Undo</button>' : ''}</div>` : '');
+  if (focusQ) { const q = document.getElementById('q'); q.focus(); q.setSelectionRange(q.value.length, q.value.length); }
+}
+
+function toast(msg, undo) {
+  clearTimeout(toastTimer);
+  S.toast = {msg, undo};
+  toastTimer = setTimeout(() => { S.toast = null; render(); }, undo ? 10000 : 3500);
+}
+
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-nb],[data-go],[data-act],[data-open],[data-forget],[data-filter]');
+  if (!el) { if (S.menu) { S.menu = false; render(); } return; }
+  const d = el.dataset;
+  if (d.nb) {
+    log.push(`${new Date().toLocaleTimeString()}  [${S.screen}${S.drawer ? ' + drawer' : ''}]  ${d.nb}`);
+    S.menu = false;
+    toast("That part isn't built yet. What would you expect to see?");
+  } else if (d.go) {
+    Object.assign(S, {screen:d.go, menu:false, drawer:null, filter:'all', q:''});
+  } else if (d.forget) {
+    S.confirm = [d.forget];
+  } else if (d.open) {
+    S.drawer = d.open;
+  } else if (d.filter) {
+    S.filter = d.filter;
+  } else if (d.act === 'menu') {
+    S.menu = !S.menu;
+  } else if (d.act === 'close') {
+    S.drawer = null;
+  } else if (d.act === 'cancel') {
+    S.confirm = null;
+  } else if (d.act === 'forget-deleted') {
+    S.confirm = live().filter(m => m.deleted).map(m => m.id);
+  } else if (d.act === 'do-forget') {
+    const ids = S.confirm;
+    S.gone.push(...ids);
+    S.confirm = null; S.drawer = null;
+    S.lastForgot = ids;
+    toast(ids.length === 1 ? 'Memory forgotten' : `${ids.length} memories forgotten`, true);
+  } else if (d.act === 'undo') {
+    S.gone = S.gone.filter(id => !S.lastForgot.includes(id));
+    S.toast = null;
+  }
+  render();
+});
+
+document.addEventListener('input', e => { if (e.target.id === 'q') { S.q = e.target.value; render(); } });
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { if (S.confirm) S.confirm = null; else if (S.drawer) S.drawer = null; else S.menu = false; render(); }
+  if (e.target.id === 'q' || !e.shiftKey) return;
+  if (e.key === 'R') { clearTimeout(toastTimer); S = fresh(); render(); }
+  if (e.key === 'L') {
+    const box = document.querySelector('.log');
+    if (box) return box.remove();
+    document.body.insertAdjacentHTML('beforeend', `<div class="log"><b>Clicks on parts that aren't built</b> (Shift+L to close)<pre>${esc(log.join('\n') || 'None yet.')}</pre></div>`);
+  }
+});
+
+render();
+</script>
+</body>
+</html>
