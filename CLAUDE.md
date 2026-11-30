@@ -1,13 +1,25 @@
 # CLAUDE.md
 
-Class research project (Northeastern, Fall 2026) by Long Vo and Tran Cong Son Nguyen: a redesign of ChatGPT's memory settings, tested with users. Read `README.md` first. It has the research questions, the persona "Alex", the 7 seeded memories, tasks T1–T4 and all survey questions. `ROUND1.md` is the Round 1 protocol and `TODO.md` lists the open tasks.
+Class research project (Northeastern, Fall 2026) by Long Vo and Tran Cong Son Nguyen: a redesign of ChatGPT's memory settings, based on interviews with users. `README.md` has the research questions, the persona "Alex", the 7 seeded memories, tasks T1–T4 and the background and survey questions.
 
-## Where things stand (Nov 4, 2026)
+## Where things stand (Nov 30, 2026)
 
-- **Done:** proposal, current-ChatGPT screenshots, B v1 screens on the pen.dev board, survey, Round 1 protocol, notes sheet.
-- **Clickable Prototype B v1 built:** `prototype-b-v1.html`, on branch `prototype-b-v1` (not merged into `master` yet).
-- **Not started:** Prototype A (a faithful copy of current ChatGPT for Round 2). It is blocked on TODO #1 and #2.
-- **No sessions run yet.** The results table at the end of `ROUND1.md` is empty.
+- **The method changed in mid-November.** We now interview people about ChatGPT's *current* memory design first, then build the redesign from what they say. This replaces testing Prototype B first (see the top of `INTERVIEW.md`).
+- **Current guide:** `INTERVIEW-WALKTHROUGH.md`. The participant opens their own ChatGPT and does tasks W1–W5 (find memory, look at it, add a "dragon fruit" test memory, remove it, show how to turn memory off). `INTERVIEW-WALKTHROUGH.docx` is the Word copy, so keep both in sync.
+- **Earlier guide:** `INTERVIEW.md` covers the same topics using the Alex persona and the current-ChatGPT screenshots. The walkthrough guide also falls back to the screenshots when a participant has no account.
+- **Sessions so far:** two sets of raw notes.
+  - `PILOT.md` is the pilot, dated Nov 16. It answers background Q1–Q7 (Q5 is blank) and adds a few design wishes.
+  - `interview2.md` is the second walkthrough interview, dated Nov 29. It covers the background questions, W1–W5 outcomes, ratings and demographics.
+  - Both are free-form notes, not yet in `notes-template.csv`.
+- **Early pattern:** both participants said memory is too hard to find and wanted it as its own tab or on the front page. The pilot participant also wanted to see which conversation each memory came from. That passes the "two or more people" bar for the first point, but no affinity mapping has been done yet.
+- **Out of date:** `README.md` ("Study at a glance", Files table), `ROUND1.md` and `TODO.md` still describe the old plan of a Round 1 test of B v1 followed by an A vs B comparison. They have not been updated for the interview approach.
+- **Prototype B v1** (`prototype-b-v1.html`) is built and merged into `master`, but it isn't used in the current interviews, which say not to show Prototype B. Keep it for later testing of the redesign.
+- **Branches:** everything is on `master`. The `prototype-b-v1` branch was fast-forward merged on Nov 30 and has nothing new.
+
+## Interview notes
+
+- Use participant codes (P1, P2…) only, and never real names. Don't record what a participant's own memories say, only how many there are and what kinds.
+- Within 24 hours of a session, write each pain point and each wish on its own line. Anything raised by two or more people goes into the redesign. Record it in the table at the end of `INTERVIEW.md`.
 
 ## prototype-b-v1.html
 
@@ -22,7 +34,7 @@ Class research project (Northeastern, Fall 2026) by Long Vo and Tran Cong Son Ng
 - **Board bug:** in `redesign-ai-memory.pen`, every memory row shows the Japan source label because the component overrides were never set. The HTML prototype uses the correct sources from the README. The board still needs fixing.
 - **Invented wording:** Alex's quotes for the 6 non-Japan memories, and the deleted chat's name "Apartment hunting", were written for the prototype. They are not on the board.
 - **No public hosting:** don't publish the prototype as a hosted page or public link, because it copies ChatGPT's name and look. Sessions run locally on a researcher's laptop.
-- **Fictional data only:** use only the fictional persona Alex. No real accounts or conversations, and no audio or video recording.
+- **Fictional data in prototypes:** prototypes and screenshots use only the fictional persona Alex. The walkthrough interview is the one exception: participants use their own ChatGPT, under the privacy rules in `INTERVIEW-WALKTHROUGH.md`. No audio, video or screen recording in any session.
 
 ## Working on this repo
 
