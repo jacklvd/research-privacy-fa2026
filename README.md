@@ -35,6 +35,9 @@ The full proposal is in [`Privacy Security Research.pdf`](./Privacy%20Security%2
 | [`TODO.md`](./TODO.md) | Open tasks before Round 1, with owners |
 | [`redesign-ai-memory.pen`](./redesign-ai-memory.pen) | pen.dev design board (keep `redesign-ai-memory-assets/` next to it) |
 | [`prototype-b-v1.html`](./prototype-b-v1.html) | Clickable Prototype B v1 for Round 1 (open in a browser; Shift+R resets) |
+| [`prototype-b-v2.html`](./prototype-b-v2.html) | B v1 plus memory entry points from the interviews: sidebar tab, profile menu, home-screen line, in-chat note |
+| [`TEST-V2.md`](./TEST-V2.md) | Usability test and questionnaire for Prototype B v2 (tasks T1–T5, ratings, record sheet) |
+| [`FOLLOWUP-V2.md`](./FOLLOWUP-V2.md) | Follow-up with P1–P3 on B v2: same tasks, whether their points are fixed, check of notes and findings |
 | [`ROUND1.md`](./ROUND1.md) | Round 1 protocol (B v1 only): screen-swap flow, shortened session, formative debrief |
 | [`notes-template.csv`](./notes-template.csv) | Note-taking sheet: one row per participant; leave A columns blank in Round 1 |
 

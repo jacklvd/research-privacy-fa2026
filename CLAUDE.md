@@ -18,6 +18,13 @@ Class research project (Northeastern, Fall 2026) by Long Vo and Tran Cong Son Ng
 - **Open concern:** P3's transcript suggests the session was recorded, which the protocol and consent script rule out. Check this with the instructor before using P3's data.
 - **Out of date:** `README.md` ("Study at a glance", Files table), `ROUND1.md` and `TODO.md` still describe the old plan of a Round 1 test of B v1 followed by an A vs B comparison. They have not been updated for the interview approach.
 - **Prototype B v1** (`prototype-b-v1.html`) is built and merged into `master`, but it isn't used in the current interviews, which say not to show Prototype B. Keep it for later testing of the redesign.
+- **Prototype B v2** (`prototype-b-v2.html`) is v1 plus memory entry points placed where P1–P3 wanted them (see `interviews/FINDINGS.md`):
+  - a **Memory** tab with a count in the main sidebar (P2), which opens the memory page in the main app instead of in Settings;
+  - **Memory** in the profile menu next to Profile (P3);
+  - a "ChatGPT remembers N things · Review" line under the message box on the home screen (P1);
+  - a "Memory updated · Manage" note in the "Japan trip ideas" chat, which opens that memory's source panel (P2, P3).
+- **Testing v2:** `TEST-V2.md` is the questionnaire for testing v2 with new participants (P4 onward). It covers T1–T4 from the README, a new task T5 that starts in a chat, ratings, and questions about the entry points. Notes go in `interviews/v2-P#.md`.
+- **Follow-ups with P1–P3:** `FOLLOWUP-V2.md` is the guide for re-interviewing P1–P3 on v2. They do the same tasks first. Then they say whether each point they raised is fixed, check their own notes and the findings (a member check), and fill gaps from round one. Notes go in `interviews/followup-P#.md`, and their results are reported separately from P4 onward. Resolve the P3 recording question before re-contacting P3.
 - **Branches:** everything is on `master`. The `prototype-b-v1` branch was fast-forward merged on Nov 30 and has nothing new.
 
 ## Interview notes
@@ -26,7 +33,9 @@ Class research project (Northeastern, Fall 2026) by Long Vo and Tran Cong Son Ng
 - Use participant codes (P1, P2…) only, and never real names. Don't record what a participant's own memories say, only how many there are and what kinds.
 - Within 24 hours of a session, write each pain point and each wish on its own line. Anything raised by two or more people goes into the redesign. Record it in the table at the end of `INTERVIEW.md`.
 
-## prototype-b-v1.html
+## prototype-b-v1.html (v2 has the same structure)
+
+- v2 adds a `chat` screen and `data-act="manage"` (with `data-mem`), which opens the memory page with that memory's drawer.
 
 - A single self-contained file with no build step and no dependencies. It runs offline, and the only network request is the Inter font from Google Fonts. Plain JS, with a state object `S` and a `render()` that rebuilds `#root`.
 - **Screens:** `home` (E1, plus the E2 profile menu as `S.menu`), `general` (E3) and `memory` (B1). Overlays on top: `S.drawer` (B2 source panel), `S.confirm` (B3 forget dialog) and `S.toast` (B3b undo).
