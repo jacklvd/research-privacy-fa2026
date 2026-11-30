@@ -7,17 +7,22 @@ Class research project (Northeastern, Fall 2026) by Long Vo and Tran Cong Son Ng
 - **The method changed in mid-November.** We now interview people about ChatGPT's *current* memory design first, then build the redesign from what they say. This replaces testing Prototype B first (see the top of `INTERVIEW.md`).
 - **Current guide:** `INTERVIEW-WALKTHROUGH.md`. The participant opens their own ChatGPT and does tasks W1–W5 (find memory, look at it, add a "dragon fruit" test memory, remove it, show how to turn memory off). `INTERVIEW-WALKTHROUGH.docx` is the Word copy, so keep both in sync.
 - **Earlier guide:** `INTERVIEW.md` covers the same topics using the Alex persona and the current-ChatGPT screenshots. The walkthrough guide also falls back to the screenshots when a participant has no account.
-- **Sessions so far:** two sets of raw notes.
-  - `PILOT.md` is the pilot, dated Nov 16. It answers background Q1–Q7 (Q5 is blank) and adds a few design wishes.
-  - `interview2.md` is the second walkthrough interview, dated Nov 29. It covers the background questions, W1–W5 outcomes, ratings and demographics.
-  - Both are free-form notes, not yet in `notes-template.csv`.
-- **Early pattern:** both participants said memory is too hard to find and wanted it as its own tab or on the front page. The pilot participant also wanted to see which conversation each memory came from. That passes the "two or more people" bar for the first point, but no affinity mapping has been done yet.
+- **Sessions so far:** three, all in `interviews/`. None of them are in `notes-template.csv` yet.
+  - `PILOT.md` (P1) is the pilot, dated Nov 16. It answers background Q1–Q7 (Q5 is blank) and adds a few design wishes.
+  - `interview2.md` (P2) is a walkthrough interview, dated Nov 29. It covers the background questions, W1–W5 outcomes, ratings and demographics.
+  - `interview3.md` (P3) is a speech-to-text transcript with a summary above it. Its summary goes further than the transcript, so cite the transcript.
+- **Findings:** `interviews/FINDINGS.md` summarizes P1–P3 by research question and compares them with Prototype B v1. Update it after each new session.
+  - All three participants found memory hard to find and want it moved out of Settings › Personalization.
+  - Two want what's stored shown more clearly.
+  - Two turned to the chat itself for help.
+- **Open concern:** P3's transcript suggests the session was recorded, which the protocol and consent script rule out. Check this with the instructor before using P3's data.
 - **Out of date:** `README.md` ("Study at a glance", Files table), `ROUND1.md` and `TODO.md` still describe the old plan of a Round 1 test of B v1 followed by an A vs B comparison. They have not been updated for the interview approach.
 - **Prototype B v1** (`prototype-b-v1.html`) is built and merged into `master`, but it isn't used in the current interviews, which say not to show Prototype B. Keep it for later testing of the redesign.
 - **Branches:** everything is on `master`. The `prototype-b-v1` branch was fast-forward merged on Nov 30 and has nothing new.
 
 ## Interview notes
 
+- Put new session notes in `interviews/` and name the next one `interview4.md`.
 - Use participant codes (P1, P2…) only, and never real names. Don't record what a participant's own memories say, only how many there are and what kinds.
 - Within 24 hours of a session, write each pain point and each wish on its own line. Anything raised by two or more people goes into the redesign. Record it in the table at the end of `INTERVIEW.md`.
 
