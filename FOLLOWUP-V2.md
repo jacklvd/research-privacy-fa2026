@@ -127,7 +127,7 @@ Debrief:
 
 ## After each session
 
-- **Type up notes:** within 24 hours, save them as `interviews/followup-P1.md`, `interviews/followup-P2.md` and `interviews/followup-P3.md`.
+- **Type up notes:** within 24 hours, save them in `follow-up-interview/` and start the file with "Follow up on P#". Add the analysis to `follow-up-interview/ANALYSIS.md`.
 - **Correct earlier notes:** if they corrected anything in Part 4, note the correction in the follow-up file. Don't edit the original notes. Update `interviews/FINDINGS.md` to match.
 
 ## Analysis

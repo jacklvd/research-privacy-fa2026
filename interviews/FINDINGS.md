@@ -2,6 +2,8 @@
 
 Summary of the first three interviews, as of Nov 30, 2026. Three people is too few to generalize, so treat these as early patterns to check in later sessions.
 
+Follow-ups on Prototype B v2 are analyzed in [`follow-up-interview/ANALYSIS.md`](../follow-up-interview/ANALYSIS.md). P2's was done on Dec 14.
+
 | Code | File | Guide used | Notes |
 |---|---|---|---|
 | P1 (pilot) | [`PILOT.md`](./PILOT.md) | `INTERVIEW.md` (pilot) | Short notes: background Q1–Q7 (Q5 blank) and design wishes |

@@ -24,7 +24,7 @@ Class research project (Northeastern, Fall 2026) by Long Vo and Tran Cong Son Ng
   - a "ChatGPT remembers N things · Review" line under the message box on the home screen (P1);
   - a "Memory updated · Manage" note in the "Japan trip ideas" chat, which opens that memory's source panel (P2, P3).
 - **Testing v2:** `TEST-V2.md` is the questionnaire for testing v2 with new participants (P4 onward). It covers T1–T4 from the README, a new task T5 that starts in a chat, ratings, and questions about the entry points. Notes go in `interviews/v2-P#.md`.
-- **Follow-ups with P1–P3:** `FOLLOWUP-V2.md` is the guide for re-interviewing P1–P3 on v2. They do the same tasks first. Then they say whether each point they raised is fixed, check their own notes and the findings (a member check), and fill gaps from round one. Notes go in `interviews/followup-P#.md`, and their results are reported separately from P4 onward. Resolve the P3 recording question before re-contacting P3.
+- **Follow-ups with P1–P3:** `FOLLOWUP-V2.md` is the guide for re-interviewing P1–P3 on v2. They do the same tasks first. Then they say whether each point they raised is fixed, check their own notes and the findings (a member check), and fill gaps from round one. Notes go in `follow-up-interview/` (each file starts "Follow up on P#"), with the analysis in `follow-up-interview/ANALYSIS.md`. Done so far: P2 on Dec 14 (`interview1.md`, plus Long's raw transcript `post-redesigned-interview.md`). Their results are reported separately from P4 onward. Resolve the P3 recording question before re-contacting P3.
 - **Branches:** everything is on `master`. The `prototype-b-v1` branch was fast-forward merged on Nov 30 and has nothing new.
 
 ## Interview notes

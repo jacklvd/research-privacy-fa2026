@@ -1,3 +1,4 @@
+Follow up on P2
 Part 2:
 T1 - Completed: Click to the memory tab on the left immediately after being asked and read out the memories for Alex. "much easier to find the memory setting compare to the original ChatGPT design". 7 - very easy
 T2 - Completed: Went through each memory one by one and see where each came from. "Easy to look for and very straightfoward". 7 - very easy
